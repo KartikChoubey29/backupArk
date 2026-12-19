@@ -1,22 +1,22 @@
-# BackupVault — Native Salesforce Backup & Relational Disaster Recovery to Google Drive
+# BackupArk — Native Salesforce Backup & Relational Disaster Recovery to Google Drive
 
-[![Protected by BackupVault](https://getbackupvault.com/assets/badge-protected.svg)](https://getbackupvault.com/)
+[![Protected by BackupArk](https://backupark.com/assets/badge-protected.svg)](https://backupark.com/)
 
 **100% Native Salesforce 2GP Managed Package** that backs up your Salesforce data, relationships, and large files directly into **your own Google Drive**—with **$0 vendor storage markup**, client-side AES-256 encryption, and zero-egress architecture.
 
-- **Website:** [https://getbackupvault.com/](https://getbackupvault.com/)
-- **Product Guide (Every Tab & Button):** [https://getbackupvault.com/product-guide.html](https://getbackupvault.com/product-guide.html)
-- **Setup & Architecture Docs:** [https://getbackupvault.com/docs.html](https://getbackupvault.com/docs.html)
-- **Git & Developer Info:** [https://getbackupvault.com/git-info.html](https://getbackupvault.com/git-info.html)
+- **Website:** [https://backupark.com/](https://backupark.com/)
+- **Product Guide (Every Tab & Button):** [https://backupark.com/product-guide.html](https://backupark.com/product-guide.html)
+- **Setup & Architecture Docs:** [https://backupark.com/docs.html](https://backupark.com/docs.html)
+- **Git & Developer Info:** [https://backupark.com/git-info.html](https://backupark.com/git-info.html)
 
 ---
 
-## Why BackupVault?
+## Why BackupArk?
 
-Most enterprise Salesforce backup vendors charge heavy per-GB storage markups and store your CRM data in their own third-party cloud. BackupVault takes a **Bring Your Own Storage (BYOS)** approach:
+Most enterprise Salesforce backup vendors charge heavy per-GB storage markups and store your CRM data in their own third-party cloud. BackupArk takes a **Bring Your Own Storage (BYOS)** approach:
 
 - **Zero Vendor Storage Markup:** Snapshots stream directly from Salesforce to your organization's Google Drive via OAuth 2.0 and Named Credentials.
-- **Zero-Egress Architecture:** Your Salesforce records never rest on BackupVault servers.
+- **Zero-Egress Architecture:** Your Salesforce records never rest on BackupArk servers.
 - **100% Native Lightning Experience:** Installed as a Salesforce 2GP Managed Package with no external middleware required.
 
 ---
@@ -56,7 +56,7 @@ Most enterprise Salesforce backup vendors charge heavy per-GB storage markups an
 # List installed packages in your target org
 sf package installed list --target-org my-prod-org
 
-# Assign the BackupVault admin permission set
+# Assign the BackupArk admin permission set
 sf org assign permset --name Backup_Restore_Admin --target-org my-prod-org
 ```
 
@@ -64,9 +64,10 @@ sf org assign permset --name Backup_Restore_Admin --target-org my-prod-org
 
 ## Links & Resources
 
-- [Product Overview & Pricing](https://getbackupvault.com/)
-- [Interactive Product Guide](https://getbackupvault.com/product-guide.html)
-- [Post-Install & Google Drive Setup Guide](https://getbackupvault.com/docs.html#installation)
-- [Salesforce Disaster Recovery Playbook](https://getbackupvault.com/articles/salesforce-disaster-recovery-playbook.html)
-- [Restoring Parent-Child Relationships Guide](https://getbackupvault.com/articles/salesforce-relationship-restore-guide.html)
-- [Recovery Guarantee & Failover Policy](https://getbackupvault.com/recovery-guarantee.html)
+- [Product Overview & Pricing](https://backupark.com/)
+- [Interactive Product Guide](https://backupark.com/product-guide.html)
+- [Post-Install & Google Drive Setup Guide](https://backupark.com/docs.html#installation)
+- [Salesforce Disaster Recovery Playbook](https://backupark.com/articles/salesforce-disaster-recovery-playbook.html)
+- [Restoring Parent-Child Relationships Guide](https://backupark.com/articles/salesforce-relationship-restore-guide.html)
+- [Recovery Guarantee & Failover Policy](https://backupark.com/recovery-guarantee.html)
+- [GitHub Repository](https://github.com/KartikChoubey29/backupArk)
